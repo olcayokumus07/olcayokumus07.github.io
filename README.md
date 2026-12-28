@@ -33,7 +33,7 @@ https://olcayokumus07.github.io
 
 ## Durum
 
-Ana sayfa, Aydınlatma, Hakkımızda, İletişim ve 404 sayfaları Türkçe ve İngilizce hazır. Arama motoru dosyaları eklendi. Sırada hız ve erişilebilirlik testleri var.
+Ana sayfa, Aydınlatma, Hakkımızda, İletişim ve 404 sayfaları Türkçe ve İngilizce hazır. Arama motoru dosyaları eklendi. Hız ve erişilebilirlik testleri yapıldı (Lighthouse: mobil performans 97-100, erişilebilirlik ve SEO 100).
 
 ## Kaynaklar
 
