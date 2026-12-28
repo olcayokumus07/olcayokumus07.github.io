@@ -33,11 +33,11 @@ Site yayına alındığında buraya eklenecek.
 
 ## Durum
 
-Ana sayfa hazır. Aydınlatma, Hakkımızda, İletişim ve 404 sayfaları yapım aşamasında.
+Ana sayfa, Aydınlatma, Hakkımızda, İletişim ve 404 sayfaları Türkçe ve İngilizce hazır. Sırada arama motoru dosyaları ve hız testleri var.
 
 ## Kaynaklar
 
 - Yazı tipleri: Poppins ve Inter (Google Fonts)
 - İkonlar: Lucide
-- Fotoğraf: Annie Spratt, Unsplash
+- Fotoğraflar: Annie Spratt, Vitaly Gariev, Lotus Design (Unsplash)
 - Kodlama sırasında yapay zekâ aracı olarak Claude kullanıldı.
