@@ -4,6 +4,7 @@
     "ana": { "tr": "index.html", "en": "en/index.html" },
     "aydinlatma": { "tr": "aydinlatma.html", "en": "en/lighting.html" },
     "hakkimizda": { "tr": "hakkimizda.html", "en": "en/about.html" },
-    "iletisim": { "tr": "iletisim.html", "en": "en/contact.html" }
+    "iletisim": { "tr": "iletisim.html", "en": "en/contact.html" },
+    "bulunamadi": { "tr": "404.html", "en": "en/404.html" }
   }
 }

@@ -22,10 +22,14 @@ foreach ($sayfa in $ayar.sayfalar.PSObject.Properties) {
     $diger = if ($dil -eq 'tr') { 'en' } else { 'tr' }
     $on = if ($dil -eq 'tr') { '' } else { '../' }
     $html = $sablon
+    # 404 her adreste acilabildigi icin baglantilari sitenin kokunden baslar.
+    if ($id -eq 'bulunamadi') { $on = '/' }
 
     # Paylasim ve arama motoru adresleri yalnizca canli adres belliyse yazilir.
     $adres = ''
-    if ($ayar.siteAdresi) {
+    if ($id -eq 'bulunamadi') {
+      $adres = '  <meta name="robots" content="noindex">'
+    } elseif ($ayar.siteAdresi) {
       $b = $ayar.siteAdresi.TrimEnd('/') + '/'
       $adres = "  <link rel=`"canonical`" href=`"$b$($sayfa.Value.$dil)`">`n" +
         "  <link rel=`"alternate`" hreflang=`"tr`" href=`"$b$($sayfa.Value.tr)`">`n" +
@@ -37,6 +41,8 @@ foreach ($sayfa in $ayar.sayfalar.PSObject.Properties) {
     $html = $html.Replace('{{dil}}', $dil).Replace('{{kok}}', $on).Replace('{{diger-dil}}', $on + $sayfa.Value.$diger)
     $html = $html.Replace('{{t:sayfa.', "{{t:$id.")
     $html = $html.Replace("{{aktif:$id}}", ' aria-current="page"')
+    # Aydinlatma, Cozumler bolumunun alt sayfasidir.
+    if ($id -eq 'aydinlatma') { $html = $html.Replace('{{aktif:cozumler}}', ' aria-current="true"') }
     $html = [regex]::Replace($html, '\{\{aktif:[^}]+\}\}', '')
 
     $html = [regex]::Replace($html, '\{\{link:([^}]+)\}\}', {
