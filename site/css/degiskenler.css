@@ -1,0 +1,65 @@
+/* Yuva stil rehberi: renk, yazi, bosluk ve kose degerlerinin tek kaynagi. */
+:root {
+  /* Renkler */
+  --yesil: #1F6F5C;
+  --yesil-koyu: #185848;
+  --yesil-acik: #E3EFEB;
+  --kehribar: #F2A541;
+  --kehribar-koyu: #E08F24;
+  --krem: #FAF6EF;
+  --beyaz: #FFFFFF;
+  --metin: #22302B;
+  --pasif-zemin: #E4E0D8;
+  --pasif-metin: #5F6A65;
+  --hata: #B3261E;
+
+  /* Yazi tipleri */
+  --font-baslik: "Poppins", "Segoe UI", sans-serif;
+  --font-govde: "Inter", "Segoe UI", sans-serif;
+
+  /* Yazi olculeri: punto / satir araligi (once telefon) */
+  --h1: 700 2.25rem/2.75rem var(--font-baslik);
+  --h2: 600 1.75rem/2.25rem var(--font-baslik);
+  --h3: 600 1.5rem/2rem var(--font-baslik);
+  --rakam: 700 2.5rem/3rem var(--font-baslik);
+  --logo: 700 2rem/2.5rem var(--font-baslik);
+  --giris: 400 1.125rem/1.75rem var(--font-govde);
+  --govde: 400 1rem/1.5rem var(--font-govde);
+  --menu: 500 1rem/1.5rem var(--font-govde);
+  --buton: 600 1rem/1.5rem var(--font-govde);
+
+  /* Bosluklar */
+  --b-1: 0.5rem;
+  --b-2: 1rem;
+  --b-3: 1.5rem;
+  --b-4: 2rem;
+  --b-5: 3rem;
+  --b-6: 5rem;
+
+  /* Koseler */
+  --kose-buton: 12px;
+  --kose-kart: 16px;
+  --kose-foto: 24px;
+
+  /* Yerlesim */
+  --icerik: 1200px;
+  --kenar: 1.25rem;
+  --aralik: 1.5rem;
+  --ust-yukseklik: 4rem;
+
+  /* Hareket */
+  --sure: 200ms;
+}
+
+@media (min-width: 768px) {
+  :root { --kenar: 2.5rem; }
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --h1: 700 3.5rem/4rem var(--font-baslik);
+    --h2: 600 2.25rem/3rem var(--font-baslik);
+    --giris: 400 1.25rem/2rem var(--font-govde);
+    --ust-yukseklik: 5rem;
+  }
+}
