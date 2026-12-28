@@ -1,0 +1,34 @@
+<main id="icerik" class="sarici">
+  <section class="giris" aria-labelledby="ana-baslik">
+    <div class="giris__yazi">
+      <h1 id="ana-baslik">{{t:ana.h1.1}} <br>{{t:ana.h1.2}}</h1>
+      <p class="giris__metin"><span>{{t:ana.metin.1}}</span> <span>{{t:ana.metin.2}}</span></p>
+      <div class="giris__butonlar">
+        <button class="buton buton--birincil" type="button" data-pencere-ac>{{t:indir}}</button>
+        <a class="buton buton--ikincil" href="#nasil-calisir">{{t:menu.nasil}}</a>
+      </div>
+    </div>
+    <div class="giris__gorsel">
+      <img class="giris__foto" src="{{kok}}gorsel/oda-588.webp" srcset="{{kok}}gorsel/oda-588.webp 588w, {{kok}}gorsel/oda-1176.webp 1176w" sizes="(min-width: 1100px) 588px, calc(100vw - 2.5rem)" width="588" height="440" alt="{{t:ana.foto}}" fetchpriority="high">
+    </div>
+  </section>
+
+  <section class="bolum" id="cozumler" aria-labelledby="cozumler-baslik">
+    <h2 id="cozumler-baslik">{{t:cozum.baslik}}</h2>
+    <div class="izgara izgara--dort">
+      <article class="kart kart--ozellik kart--baglanti belir">{{ikon:isik}}<h3><a href="{{link:aydinlatma}}">{{t:isik.ad}}</a></h3><p><span class="kart__satir">{{t:isik.1}}</span> <span class="kart__satir">{{t:isik.2}}</span></p></article>
+      <article class="kart kart--ozellik belir">{{ikon:isi}}<h3>{{t:isi.ad}}</h3><p><span class="kart__satir">{{t:isi.1}}</span> <span class="kart__satir">{{t:isi.2}}</span></p></article>
+      <article class="kart kart--ozellik belir">{{ikon:kilit}}<h3>{{t:kilit.ad}}</h3><p><span class="kart__satir">{{t:kilit.1}}</span> <span class="kart__satir">{{t:kilit.2}}</span></p></article>
+      <article class="kart kart--ozellik belir">{{ikon:kamera}}<h3>{{t:kamera.ad}}</h3><p><span class="kart__satir">{{t:kamera.1}}</span> <span class="kart__satir">{{t:kamera.2}}</span></p></article>
+    </div>
+  </section>
+
+  <section class="bolum" id="nasil-calisir" aria-labelledby="nasil-baslik">
+    <h2 id="nasil-baslik">{{t:adim.baslik}}</h2>
+    <ol class="izgara izgara--uc">
+      <li class="kart kart--adim belir"><p class="rakam" aria-hidden="true">1</p><h3>{{t:adim1.ad}}</h3><p>{{t:adim1.metin}}</p></li>
+      <li class="kart kart--adim belir"><p class="rakam" aria-hidden="true">2</p><h3>{{t:adim2.ad}}</h3><p>{{t:adim2.metin}}</p></li>
+      <li class="kart kart--adim belir"><p class="rakam" aria-hidden="true">3</p><h3>{{t:adim3.ad}}</h3><p>{{t:adim3.metin}}</p></li>
+    </ol>
+  </section>
+</main>
