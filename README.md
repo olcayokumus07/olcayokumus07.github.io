@@ -29,11 +29,11 @@ Yuva, Web Tasarımının Temelleri dersi final projesi için hazırlanmış haya
 
 ## Canlı adres
 
-Site yayına alındığında buraya eklenecek.
+https://yuva-akilli-ev-olcay.netlify.app
 
 ## Durum
 
-Ana sayfa, Aydınlatma, Hakkımızda, İletişim ve 404 sayfaları Türkçe ve İngilizce hazır. Sırada arama motoru dosyaları ve hız testleri var.
+Ana sayfa, Aydınlatma, Hakkımızda, İletişim ve 404 sayfaları Türkçe ve İngilizce hazır. Arama motoru dosyaları eklendi. Sırada hız ve erişilebilirlik testleri var.
 
 ## Kaynaklar
 

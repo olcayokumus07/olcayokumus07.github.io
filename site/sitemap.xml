@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/"/>
+  </url>
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/"/>
+  </url>
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/aydinlatma.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/aydinlatma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/lighting.html"/>
+  </url>
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/en/lighting.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/aydinlatma.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/lighting.html"/>
+  </url>
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/hakkimizda.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/iletisim.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/contact.html"/>
+  </url>
+  <url>
+    <loc>https://yuva-akilli-ev-olcay.netlify.app/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yuva-akilli-ev-olcay.netlify.app/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yuva-akilli-ev-olcay.netlify.app/en/contact.html"/>
+  </url>
+</urlset>

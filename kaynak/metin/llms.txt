@@ -1,0 +1,11 @@
+# Yuva
+
+> Yuva, ışık, ısıtma, kilit ve kameraları tek uygulamada toplayan hayali bir akıllı ev markasıdır. Site, üniversitede Web Tasarımının Temelleri dersi final projesi olarak hazırlandı. Satılan bir ürün veya indirilebilen bir uygulama yoktur.
+
+## Türkçe sayfalar
+
+{{tr}}
+
+## English pages
+
+{{en}}

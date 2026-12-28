@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuva-akilli-ev-olcay.netlify.app/sitemap.xml

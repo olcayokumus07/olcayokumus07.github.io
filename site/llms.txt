@@ -1,0 +1,17 @@
+# Yuva
+
+> Yuva, ışık, ısıtma, kilit ve kameraları tek uygulamada toplayan hayali bir akıllı ev markasıdır. Site, üniversitede Web Tasarımının Temelleri dersi final projesi olarak hazırlandı. Satılan bir ürün veya indirilebilen bir uygulama yoktur.
+
+## Türkçe sayfalar
+
+- [Yuva | Akıllı ev, tek uygulamada](https://yuva-akilli-ev-olcay.netlify.app/): Yuva ile ışık, ısıtma, kilit ve kameraları tek uygulamadan yönet. Kurulumu kolay, kullanması daha da kolay.
+- [Akıllı Aydınlatma | Yuva](https://yuva-akilli-ev-olcay.netlify.app/aydinlatma.html): Yuva ile evindeki lambaları telefonundan aç, kapat veya kıs. Dışarıdayken bile ışığın kontrolü sende.
+- [Hakkımızda | Yuva](https://yuva-akilli-ev-olcay.netlify.app/hakkimizda.html): Yuva, akıllı evi herkes için kolaylaştırmak isteyen hayali bir marka. Neye önem verdiğimizi burada oku.
+- [İletişim | Yuva](https://yuva-akilli-ev-olcay.netlify.app/iletisim.html): Yuva’ya sorunu yaz. İletişim formu, e-posta, telefon ve adres bilgileri bu sayfada.
+
+## English pages
+
+- [Yuva | Your smart home in one app](https://yuva-akilli-ev-olcay.netlify.app/en/): Control lights, heating, locks and cameras from one app with Yuva. Easy to set up, even easier to use.
+- [Smart Lighting | Yuva](https://yuva-akilli-ev-olcay.netlify.app/en/lighting.html): Turn your lamps on, off or down from your phone with Yuva, even when you are away from home.
+- [About Us | Yuva](https://yuva-akilli-ev-olcay.netlify.app/en/about.html): Yuva is a fictional brand that wants to make smart homes easy for everyone. Read what matters to us.
+- [Contact | Yuva](https://yuva-akilli-ev-olcay.netlify.app/en/contact.html): Send your question to Yuva. Find the contact form, email, phone and address on this page.
