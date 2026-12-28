@@ -35,6 +35,7 @@ foreach ($sayfa in $ayar.sayfalar.PSObject.Properties) {
     $adres = ''
     if ($id -eq 'bulunamadi') {
       $adres = '  <meta name="robots" content="noindex">'
+      if ($b) { $adres += "`n  <meta property=`"og:image`" content=`"$($b)gorsel/paylasim-$dil.jpg`">`n  <meta name=`"twitter:card`" content=`"summary_large_image`">" }
     } elseif ($ayar.siteAdresi) {
       $tr = Get-Adres $sayfa.Value.tr
       $en = Get-Adres $sayfa.Value.en
