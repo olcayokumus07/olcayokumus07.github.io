@@ -1,0 +1,22 @@
+<main id="icerik" class="sarici">
+  <div class="giris iletisim">
+    <div class="giris__yazi">
+      <h1>{{t:iletisim.h1}}</h1>
+      <p class="giris__metin"><span>{{t:iletisim.metin.1}}</span> <span>{{t:iletisim.metin.2}}</span></p>
+      <ul class="bilgi">
+        <li>{{ikon:eposta}}<div><h2>{{t:iletisim.eposta}}</h2><p><a href="mailto:merhaba@yuva.example">merhaba@yuva.example</a></p></div></li>
+        <li>{{ikon:telefon}}<div><h2>{{t:iletisim.telefon}}</h2><p>0242 000 00 00</p></div></li>
+        <li>{{ikon:konum}}<div><h2>{{t:iletisim.konum}}</h2><p>{{t:iletisim.adres}}</p></div></li>
+      </ul>
+    </div>
+    <form class="kart form" novalidate aria-label="{{t:form.ad}}" data-bos="{{t:form.hata.bos}}" data-eposta="{{t:form.hata.eposta}}" data-konu="{{t:form.hata.konu}}" data-kisa="{{t:form.hata.kisa}}" data-hatali="{{t:form.hatali}}" data-tamam="{{t:form.tamam}}">
+      <p class="alan"><label for="isim">{{t:form.isim}}</label><input id="isim" name="isim" type="text" autocomplete="name" required aria-describedby="isim-hata"><span class="alan__hata" id="isim-hata"></span></p>
+      <p class="alan"><label for="eposta">{{t:form.eposta}}</label><input id="eposta" name="eposta" type="email" autocomplete="email" required aria-describedby="eposta-hata"><span class="alan__hata" id="eposta-hata"></span></p>
+      <p class="alan"><label for="konu">{{t:form.konu}}</label><select id="konu" name="konu" required aria-describedby="konu-hata"><option value="">{{t:form.konu.sec}}</option><option>{{t:form.konu.1}}</option><option>{{t:form.konu.2}}</option><option>{{t:form.konu.3}}</option></select><span class="alan__hata" id="konu-hata"></span></p>
+      <p class="alan"><label for="mesaj">{{t:form.mesaj}}</label><textarea id="mesaj" name="mesaj" rows="4" minlength="10" required aria-describedby="mesaj-hata"></textarea><span class="alan__hata" id="mesaj-hata"></span></p>
+      <button class="buton buton--birincil" type="submit">{{t:form.gonder}}</button>
+      <p class="form__sonuc" role="status"></p>
+    </form>
+  </div>
+</main>
+<script src="{{kok}}js/form.js" defer></script>

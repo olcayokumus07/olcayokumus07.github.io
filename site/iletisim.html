@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim | Yuva</title>
+  <meta name="description" content="Yuva’ya sorunu yaz. İletişim formu, e-posta, telefon ve adres bilgileri bu sayfada.">
+  <meta name="theme-color" content="#1F6F5C">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yuva">
+  <meta property="og:title" content="İletişim | Yuva">
+  <meta property="og:description" content="Yuva’ya sorunu yaz. İletişim formu, e-posta, telefon ve adres bilgileri bu sayfada.">
+  <meta property="og:locale" content="tr_TR">
+
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&family=Poppins:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/degiskenler.css">
+  <link rel="stylesheet" href="css/stil.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <div class="sarici ust__ic">
+    <a class="logo ust__logo" href="index.html" aria-label="Yuva, ana sayfa">Yuva</a>
+    <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç" data-ac="Menüyü aç" data-kapat="Menüyü kapat"><span class="menu-dugme__cizgi"></span></button>
+    <nav class="menu" id="menu" aria-label="Ana menü">
+      <ul class="menu__liste">
+        <li><a href="index.html#cozumler">Çözümler</a></li>
+        <li><a href="index.html#nasil-calisir">Nasıl Çalışır</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+      </ul>
+      <div class="menu__dil"><a href="en/contact.html" hreflang="en" lang="en" aria-label="EN, English version">EN</a></div>
+      <button class="buton buton--birincil" type="button" data-pencere-ac>Uygulamayı İndir</button>
+    </nav>
+  </div>
+</header>
+<main id="icerik" class="sarici">
+  <div class="giris iletisim">
+    <div class="giris__yazi">
+      <h1>Bize yaz</h1>
+      <p class="giris__metin"><span>Kurulum, cihazlar veya uygulama hakkında</span> <span>aklına takılanı sor.</span></p>
+      <ul class="bilgi">
+        <li><svg class="ikon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#E3EFEB"/><g transform="translate(12 12)" fill="none" stroke="#1F6F5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" /></g></svg><div><h2>E-posta</h2><p><a href="mailto:merhaba@yuva.example">merhaba@yuva.example</a></p></div></li>
+        <li><svg class="ikon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#E3EFEB"/><g transform="translate(12 12)" fill="none" stroke="#1F6F5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></g></svg><div><h2>Telefon</h2><p>0242 000 00 00</p></div></li>
+        <li><svg class="ikon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#E3EFEB"/><g transform="translate(12 12)" fill="none" stroke="#1F6F5C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" /></g></svg><div><h2>Adres</h2><p>Antalya, Türkiye</p></div></li>
+      </ul>
+    </div>
+    <form class="kart form" novalidate aria-label="İletişim formu" data-bos="Bu alanı doldur." data-eposta="E-postanı ad@ornek.com biçiminde yaz." data-konu="Bir konu seç." data-kisa="Mesajın en az 10 karakter olsun." data-hatali="İşaretli alanları düzelt, sonra tekrar gönder." data-tamam="Form doğru dolduruldu. Yuva bir öğrenci projesi olduğu için mesajın kimseye iletilmedi.">
+      <p class="alan"><label for="isim">Ad soyad</label><input id="isim" name="isim" type="text" autocomplete="name" required aria-describedby="isim-hata"><span class="alan__hata" id="isim-hata"></span></p>
+      <p class="alan"><label for="eposta">E-posta adresi</label><input id="eposta" name="eposta" type="email" autocomplete="email" required aria-describedby="eposta-hata"><span class="alan__hata" id="eposta-hata"></span></p>
+      <p class="alan"><label for="konu">Konu</label><select id="konu" name="konu" required aria-describedby="konu-hata"><option value="">Konu seç</option><option>Kurulum</option><option>Cihazlar</option><option>Diğer</option></select><span class="alan__hata" id="konu-hata"></span></p>
+      <p class="alan"><label for="mesaj">Mesajın</label><textarea id="mesaj" name="mesaj" rows="4" minlength="10" required aria-describedby="mesaj-hata"></textarea><span class="alan__hata" id="mesaj-hata"></span></p>
+      <button class="buton buton--birincil" type="submit">Gönder</button>
+      <p class="form__sonuc" role="status"></p>
+    </form>
+  </div>
+</main>
+<script src="js/form.js" defer></script><footer class="alt">
+  <div class="sarici alt__ic">
+    <div>
+      <p class="logo">Yuva</p>
+      <p class="alt__slogan">Evin, tek dokunuşla hazır.</p>
+      <p class="alt__not">© 2026 Yuva</p>
+    </div>
+    <nav class="alt__menu" aria-label="Alt menü">
+      <ul>
+        <li><a href="index.html#cozumler">Çözümler</a></li>
+        <li><a href="index.html#nasil-calisir">Nasıl Çalışır</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<dialog class="pencere" aria-labelledby="pencere-baslik">
+  <h2 id="pencere-baslik">Yuva bir öğrenci projesi</h2>
+  <p>Yuva, ders için tasarlanmış hayali bir akıllı ev markasıdır. Bu yüzden indirilebilecek gerçek bir uygulaması yok.</p>
+  <form method="dialog"><button class="buton buton--birincil">Tamam</button></form>
+</dialog>
+</body>
+</html>
