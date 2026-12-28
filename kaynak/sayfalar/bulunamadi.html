@@ -1,3 +1,7 @@
+<script>
+  // GitHub Pages tek 404 sayfasi sunar; /en/ altindaki ziyaretci Ingilizce olana gecer.
+  if (document.documentElement.lang === 'tr' && location.pathname.startsWith('/en/')) location.replace('/en/404.html');
+</script>
 <main id="icerik" class="sarici bulunamadi">
   <p class="bulunamadi__kod" aria-hidden="true">404</p>
   <h1>{{t:bulunamadi.h1}}</h1>

@@ -29,7 +29,7 @@ Yuva, Web Tasarımının Temelleri dersi final projesi için hazırlanmış haya
 
 ## Canlı adres
 
-https://yuva-akilli-ev-olcay.netlify.app
+https://olcayokumus07.github.io
 
 ## Durum
 
