@@ -26,6 +26,7 @@
   --logo: 700 2rem/2.5rem var(--font-baslik);
   --giris: 400 1.125rem/1.75rem var(--font-govde);
   --govde: 400 1rem/1.5rem var(--font-govde);
+  --kucuk: 400 0.875rem/1.25rem var(--font-govde);
   --menu: 500 1rem/1.5rem var(--font-govde);
   --buton: 600 1rem/1.5rem var(--font-govde);
 
@@ -47,6 +48,31 @@
   --kenar: 1.25rem;
   --aralik: 1.5rem;
   --ust-yukseklik: 4rem;
+
+  /* Masaustunde PSD uzerinden olculen bosluklar */
+  --giris-ust: 60px;
+  --giris-alt: 74px;
+  --giris-baslik-ust: 57px;
+  --giris-metin-ust: 33px;
+  --giris-buton-ust: 34px;
+  --bolum-alt: 76px;
+  --bolum-son: 80px;
+  --izgara-ust: 50px;
+  --izgara-uc-ust: 48px;
+  --kart-boy: 220px;
+  --kart-baslik-ust: 17px;
+  --kart-metin-ust: 14px;
+  --adim-boy: 180px;
+  --adim-ust: 6px;
+  --adim-baslik-ust: 19px;
+  --adim-metin-ust: 12px;
+  --ikonlu-metin-ust: 10px;
+  --bulunamadi-kenar: 100px;
+  --alt-boy: 200px;
+  --alt-ust: 36px;
+  --alt-slogan-ust: 15px;
+  --alt-menu-en: 384px;
+  --menu-aralik: 2.4375rem;
 
   /* Hareket */
   --sure: 200ms;
